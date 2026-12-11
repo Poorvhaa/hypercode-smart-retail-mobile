@@ -1,0 +1,6 @@
+{
+  "platforms": ["android"],
+  "android": {
+    "modules": ["in.hypercode.smartretail.pos.printer.HyperCodeThermalPrinterModule"]
+  }
+}
